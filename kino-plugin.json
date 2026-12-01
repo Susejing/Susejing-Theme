@@ -1,1 +1,74 @@
-PLACEHOLDER
+{
+  "id": "theme-susejlegend",
+  "name": "Susejlegend",
+  "version": "1.0.5",
+  "apiVersion": 26,
+  "entry": "plugin.js",
+  "icon": "icon.png",
+  "description": "Tema azul nocturno de Susejlegend: ciudad china, faroles y energia cian sobre el fondo oficial.",
+  "author": "Susejing",
+  "homepage": "https://github.com/Susejing",
+  "hosts": [],
+  "categories": ["themes"],
+  "capabilities": ["screen"],
+  "screen": {
+    "label": "Susejlegend",
+    "labelEn": "Susejlegend",
+    "icon": "palette",
+    "menuOpens": "screen",
+    "opensFrom": ["menu", "settings"]
+  },
+  "appThemes": [
+    {
+      "id": "susejlegend",
+      "name": { "es": "Susejlegend", "en": "Susejlegend" },
+      "colors": {
+        "accent": "#22D3EE",
+        "onAccent": "#041018",
+        "background": "#050B18",
+        "surface": "#0C1528",
+        "surfaceHigh": "#142238",
+        "railPanel": "#08101C",
+        "textPrimary": "#E8F4FF",
+        "textSecondary": "#8FB4D4",
+        "focus": "#67E8F9",
+        "onFocus": "#041018",
+        "outline": "#1E3A5F",
+        "border": "#1E4A6E"
+      },
+      "background": {
+        "image": { "asset": "background", "fit": "cover", "dim": 0.22 }
+      },
+      "shape": {
+        "cardRadius": 14,
+        "channelRadius": 14,
+        "buttonRadius": 16,
+        "chipRadius": 18,
+        "dialogRadius": 18,
+        "inputRadius": 12,
+        "heroRadius": 20,
+        "railItemRadius": 14,
+        "cardBorder": 1,
+        "panelBorder": 1
+      },
+      "typography": { "scale": 1.0, "titleScale": 1.05, "bodyScale": 1.0 },
+      "style": { "gloss": 0.35 },
+      "layout": { "hero": "framed", "rail": "floating" },
+      "assets": [
+        {
+          "id": "background",
+          "path": "background.webp",
+          "sha256": "ad1a60046f8b27393b246d480ca8cbd547645710f3e8165e5fe9b347cb141bf5",
+          "bytes": 507514
+        }
+      ],
+      "adjustable": {
+        "colors.accent": { "swatches": ["#22D3EE", "#38BDF8", "#818CF8", "#FBBF24"] },
+        "background": true,
+        "shape.cardRadius": { "min": 0, "max": 24 },
+        "typography.scale": { "min": 0.9, "max": 1.2 }
+      },
+      "pluginColors": "respect"
+    }
+  ]
+}
