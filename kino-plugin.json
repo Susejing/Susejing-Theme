@@ -1,27 +1,39 @@
 {
   "id": "theme-susejlegend",
   "name": "Susejlegend",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
   "description": "Tema azul nocturno de Susejlegend: ciudad china, faroles y energia cian sobre el fondo oficial.",
   "author": "Susejing",
   "homepage": "https://github.com/Susejing",
-  "hosts": [],
-  "categories": ["themes"],
-  "capabilities": ["screen"],
+  "hosts": [
+    "raw.githubusercontent.com"
+  ],
+  "categories": [
+    "themes"
+  ],
+  "capabilities": [
+    "screen"
+  ],
   "screen": {
     "label": "Susejlegend",
     "labelEn": "Susejlegend",
     "icon": "palette",
     "menuOpens": "screen",
-    "opensFrom": ["menu", "settings"]
+    "opensFrom": [
+      "menu",
+      "settings"
+    ]
   },
   "appThemes": [
     {
       "id": "susejlegend",
-      "name": { "es": "Susejlegend", "en": "Susejlegend" },
+      "name": {
+        "es": "Susejlegend",
+        "en": "Susejlegend"
+      },
       "colors": {
         "accent": "#22D3EE",
         "onAccent": "#041018",
@@ -37,7 +49,11 @@
         "border": "#1E4A6E"
       },
       "background": {
-        "image": { "asset": "background", "fit": "cover", "dim": 0.22 }
+        "image": {
+          "asset": "background",
+          "fit": "cover",
+          "dim": 0.22
+        }
       },
       "shape": {
         "cardRadius": 14,
@@ -51,9 +67,18 @@
         "cardBorder": 1,
         "panelBorder": 1
       },
-      "typography": { "scale": 1.0, "titleScale": 1.05, "bodyScale": 1.0 },
-      "style": { "gloss": 0.35 },
-      "layout": { "hero": "framed", "rail": "floating" },
+      "typography": {
+        "scale": 1,
+        "titleScale": 1.05,
+        "bodyScale": 1
+      },
+      "style": {
+        "gloss": 0.35
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
       "assets": [
         {
           "id": "background",
@@ -63,10 +88,23 @@
         }
       ],
       "adjustable": {
-        "colors.accent": { "swatches": ["#22D3EE", "#38BDF8", "#818CF8", "#FBBF24"] },
+        "colors.accent": {
+          "swatches": [
+            "#22D3EE",
+            "#38BDF8",
+            "#818CF8",
+            "#FBBF24"
+          ]
+        },
         "background": true,
-        "shape.cardRadius": { "min": 0, "max": 24 },
-        "typography.scale": { "min": 0.9, "max": 1.2 }
+        "shape.cardRadius": {
+          "min": 0,
+          "max": 24
+        },
+        "typography.scale": {
+          "min": 0.9,
+          "max": 1.2
+        }
       },
       "pluginColors": "respect"
     }
